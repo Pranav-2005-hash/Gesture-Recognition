@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data files (large images)
+data/
+processed/
+models/*.h5
+models/*.npy
+
+# OS files
+.DS_Store
+Thumbs.db
+Indian/
